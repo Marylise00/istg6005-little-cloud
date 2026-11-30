@@ -7,8 +7,8 @@
   "features": {
     "ghcr.io/devcontainers/features/python:1": {},
     "ghcr.io/devcontainers/features/node:1": {
-      "version": "lts"
+      "version": "22"
     }
   },
-  "postCreateCommand": "npm install -g @openai/codex@latest && codex --version"
+  "forwardPorts": [5678],"postCreateCommand": "npm install -g @openai/codex@latest && codex --version"
 }
