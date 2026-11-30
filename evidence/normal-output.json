@@ -1,0 +1,47 @@
+[
+  {
+    "caseId": "normal",
+    "servings": 2,
+    "diet": "vegetarian",
+    "status": "meal_plan",
+    "reasons": [],
+    "mealPlan": {
+      "title": "Chickpea Salad",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "chickpeas",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "tomato",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "cucumber",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "name": "lemon juice",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "olive oil",
+          "quantity": 15,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "In a large bowl, combine the drained chickpeas, diced tomato, and diced cucumber.",
+        "In a small bowl, whisk together the lemon juice and olive oil.",
+        "Pour the dressing over the chickpea mixture and toss to combine.",
+        "Serve chilled or at room temperature."
+      ]
+    },
+    "shoppingList": []
+  }
+]

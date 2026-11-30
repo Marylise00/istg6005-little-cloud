@@ -1,0 +1,49 @@
+[
+  {
+    "caseId": "incomplete",
+    "servings": null,
+    "diet": "vegetarian",
+    "mandatoryIngredients": [
+      "chickpeas"
+    ],
+    "pantry": [
+      {
+        "name": "chickpeas",
+        "quantity": 400,
+        "unit": "g",
+        "vegetarian": true
+      },
+      {
+        "name": "tomato",
+        "quantity": 300,
+        "unit": "g",
+        "vegetarian": true
+      },
+      {
+        "name": "cucumber",
+        "quantity": 250,
+        "unit": "g",
+        "vegetarian": true
+      },
+      {
+        "name": "lemon juice",
+        "quantity": 45,
+        "unit": "ml",
+        "vegetarian": true
+      },
+      {
+        "name": "olive oil",
+        "quantity": 30,
+        "unit": "ml",
+        "vegetarian": true
+      }
+    ],
+    "ready": false,
+    "status": "needs_review",
+    "reasons": [
+      "Servings must be a positive whole number."
+    ],
+    "mealPlan": null,
+    "shoppingList": []
+  }
+]

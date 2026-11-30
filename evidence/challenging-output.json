@@ -1,0 +1,55 @@
+[
+  {
+    "caseId": "challenging",
+    "servings": 2,
+    "diet": "vegetarian",
+    "mandatoryIngredients": [
+      "chicken"
+    ],
+    "pantry": [
+      {
+        "name": "chickpeas",
+        "quantity": 400,
+        "unit": "g",
+        "vegetarian": true
+      },
+      {
+        "name": "tomato",
+        "quantity": 300,
+        "unit": "g",
+        "vegetarian": true
+      },
+      {
+        "name": "cucumber",
+        "quantity": 250,
+        "unit": "g",
+        "vegetarian": true
+      },
+      {
+        "name": "lemon juice",
+        "quantity": 45,
+        "unit": "ml",
+        "vegetarian": true
+      },
+      {
+        "name": "olive oil",
+        "quantity": 30,
+        "unit": "ml",
+        "vegetarian": true
+      },
+      {
+        "name": "chicken",
+        "quantity": 300,
+        "unit": "g",
+        "vegetarian": false
+      }
+    ],
+    "ready": false,
+    "status": "needs_review",
+    "reasons": [
+      "Vegetarian requirement conflicts with mandatory ingredient: chicken."
+    ],
+    "mealPlan": null,
+    "shoppingList": []
+  }
+]
